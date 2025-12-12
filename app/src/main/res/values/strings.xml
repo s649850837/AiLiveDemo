@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">AiLiveDemo</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="mute">Mute</string>
+    <string name="unmute">Unmute</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connecting">Connecting...</string>
+    <string name="status_connected">Connected</string>
+    <string name="room_url_hint">Room URL</string>
+    <string name="token_hint">Token</string>
+</resources>
